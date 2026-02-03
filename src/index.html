@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Craftry | Employee Workspace</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">The Craftry</p>
+          <h1>Employee Workspace</h1>
+          <p class="subhead">
+            Sign in to access your ClickUp-inspired work hub and company resources in one place.
+          </p>
+        </div>
+        <div class="hero-card">
+          <h2>Sign in</h2>
+          <form id="login-form" class="login-form">
+            <label>
+              Employee ID
+              <input type="text" name="employeeId" placeholder="Enter your ID" required />
+            </label>
+            <label>
+              Password
+              <input type="password" name="password" placeholder="Enter your password" required />
+            </label>
+            <button type="submit">Access Workspace</button>
+            <p class="helper">Use your company credentials to unlock your tools.</p>
+          </form>
+        </div>
+      </header>
+
+      <section id="workspace" class="workspace hidden" aria-live="polite">
+        <div class="workspace-header">
+          <div>
+            <h2>Welcome to your ClickUp-style hub</h2>
+            <p>
+              Quickly jump into tasks, dashboards, and documents designed to mirror the ClickUp
+              experience for The Craftry teams.
+            </p>
+          </div>
+          <a class="primary-link" href="https://clickup.com/" target="_blank" rel="noreferrer">
+            Open ClickUp
+          </a>
+        </div>
+
+        <div class="grid">
+          <article class="card">
+            <h3>My Tasks</h3>
+            <p>Track priorities, due dates, and assignments with a focused task list.</p>
+            <ul>
+              <li>Today’s focus</li>
+              <li>Upcoming deadlines</li>
+              <li>Quick add task</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Team Dashboard</h3>
+            <p>Monitor sprint health, workload, and performance metrics at a glance.</p>
+            <ul>
+              <li>Workload chart</li>
+              <li>Project status</li>
+              <li>Goal tracking</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Docs & Resources</h3>
+            <p>Centralize SOPs, meeting notes, and creative references.</p>
+            <ul>
+              <li>Brand guidelines</li>
+              <li>Project briefs</li>
+              <li>Meeting recaps</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Automations</h3>
+            <p>Stay in the flow with automated reminders and updates.</p>
+            <ul>
+              <li>Status alerts</li>
+              <li>Slack notifications</li>
+              <li>Weekly summaries</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
